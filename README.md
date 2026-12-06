@@ -5,8 +5,8 @@ Engineered by Sakib Prodhan (sakibprodhan2003@gmail.com).
 
 ## 🚀 Download APK
 
-Download the ready-to-install Android Release APK directly:
 - 📦 **[Download ByteCalc.apk (2.3 MB)](https://github.com/sakibpro2003/Calculator/raw/main/release/ByteCalc.apk)**
+- 🏷️ **[View v1.0.0 Release Tag](https://github.com/sakibpro2003/Calculator/releases/tag/v1.0.0)**
 
 ## Build
 
